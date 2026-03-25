@@ -1,0 +1,9 @@
+pytest
+requests
+paho-mqtt
+pytest-xdist
+python-dotenv
+kafka-python
+jsonschema
+psycopg2-binary
+sqlalchemy
